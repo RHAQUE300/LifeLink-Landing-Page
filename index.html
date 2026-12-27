@@ -535,9 +535,23 @@
       color: var(--muted);
       font-size: .82rem;
     }
-    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      text-align: center;
+    }
     .footer-brand { color: var(--text); font-weight: 700; }
-    .footer-links { display: flex; gap: 22px; }
+    .footer-links {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px 22px;
+      text-align: center;
+    }
     .footer-links a:hover { color: var(--text); }
     /* Keep obsolete authentication links out of the public footer. */
     .footer-links a[href*="login"], .footer-links a[href*="signin"] { display: none !important; }
@@ -703,7 +717,7 @@
       .section-head { margin-bottom: 28px; }
       .feature { min-height: auto; padding: 22px; }
       .cta { margin-bottom: 32px; padding: 40px 20px; border-radius: 24px; }
-      .footer-inner { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .footer-inner { align-items: center; gap: 12px; }
     }
 
     /* Legacy override anchor */
@@ -733,7 +747,7 @@
       .section-head { margin-bottom: 32px; }
       .feature { min-height: auto; }
       .cta { margin-bottom: 65px; padding: 48px 22px; }
-      .footer-inner { flex-direction: column; align-items: flex-start; }
+      .footer-inner { align-items: center; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
@@ -845,7 +859,7 @@
 
   <footer>
     <div class="wrap footer-inner">
-      <div><span class="footer-brand">LifeLink</span><span> &nbsp;·&nbsp; Link your day, your way.</span></div>
+      <div><span class="footer-brand">LifeLink</span></div>
       <div class="footer-links"><a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="https://rhaque300.github.io/LifeLink-Landing-Page/about.html">About LifeLink</a><a href="https://rhaque300.github.io/LifeLink-Landing-Page/privacy.html">Privacy</a></div>
       <div>© <span id="year"></span> LifeLink</div>
     </div>
