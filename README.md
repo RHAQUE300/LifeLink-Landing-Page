@@ -1,14 +1,19 @@
 # LifeLink — Official Website
 
-This repository contains the official public landing website for **LifeLink**, a unified digital workspace developed by **RHAQUE300**.
+The official public website for **LifeLink**, a connected digital workspace that brings supported apps and accounts, browser resources, tasks, calendar activity, notes and AI assistance into one place.
 
-- **Official website:** https://rhaque300.github.io/LifeLink-Landing-Page/
-- **Sitemap:** https://rhaque300.github.io/LifeLink-Landing-Page/sitemap.xml
-- **Application source and releases:** https://github.com/RHAQUE300/LifeLink
-- **Developer profile:** https://github.com/RHAQUE300
-- **About the developer:** https://rhaque300.github.io/LifeLink-Landing-Page/about.html
+**Link your day, your way.**
+
+## Official links
+
+- **LifeLink website:** https://rhaque300.github.io/LifeLink-Landing-Page/
+- **About LifeLink:** https://rhaque300.github.io/LifeLink-Landing-Page/about.html
 - **Privacy statement:** https://rhaque300.github.io/LifeLink-Landing-Page/privacy.html
+- **LifeLink application and source code:** https://github.com/RHAQUE300/LifeLink
+- **Latest Windows release:** https://github.com/RHAQUE300/LifeLink/releases/latest
 
-LifeLink brings supported applications, tasks, calendar activity and AI assistance into one connected workspace. The landing page provides product information and links to the Windows application downloads.
+## Explore LifeLink
 
-The preferred public website URL is https://rhaque300.github.io/LifeLink-Landing-Page/
+LifeLink brings together supported apps and account connections, Browser, My Apps, Discover, Connectors, Task Bubbles, calendar activity, notes, a personal Vault and LifeLink AI. Available services and information depend on the integrations and permissions associated with your account.
+
+This repository contains the official LifeLink product website. For the application, releases and source code, visit the LifeLink application repository.
